@@ -1,0 +1,19 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Secrets — never commit real credentials
+.env
+*.env
+!.env.example
+*.key
+*.pem
+credentials*.json
+garanti.config.json
+
+# Scratch
+tmp/
+*.log
